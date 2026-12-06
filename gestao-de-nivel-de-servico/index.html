@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ciclo mensal de medição, revisão e melhoria dos SLAs de um ERP, com controles, papéis e indicadores.">
+  <meta name="theme-color" content="#0c1629">
+  <title>Gestão de nível de serviço | Fabrício Futagawa</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="case">
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="../" aria-label="Fabrício Futagawa, início"><span class="mark">FF</span><span>Fabrício Futagawa<small>Portfólio BPMN</small></span></a>
+      <nav aria-label="Navegação principal">
+        <a href="../#projetos" aria-current="true">Projetos</a>
+        <a href="../#sobre">Sobre mim</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="amber">
+      <section class="case-hero">
+        <div class="wrap">
+          <nav class="breadcrumbs" aria-label="Localização"><a href="../#projetos">Projetos</a><span aria-hidden="true">/</span><span aria-current="page">Nível de serviço</span></nav>
+          <div class="case-title-grid">
+            <div>
+              <p class="eyebrow"><span class="rule"></span> Governança de serviços</p>
+              <h1>Gestão de nível de serviço</h1>
+              <p>Um ciclo mensal que mede o SLA com uma regra única, transforma cada desvio em ação com dono e prazo e mantém o acordo com o negócio atualizado.</p>
+            </div>
+            <a class="button button-primary" href="../assets/modelos/04-gestao-nivel-servico.bpmn" download><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> Baixar modelo BPMN</a>
+          </div>
+        </div>
+      </section>
+      <div class="case-menu">
+        <nav class="wrap" aria-label="Seções do estudo">
+          <a href="#contexto">Contexto</a><a href="#processo">AS-IS e TO-BE</a><a href="#acordo">Acordo e papéis</a><a href="#indicadores">Indicadores</a><a href="#cenarios">Cenários</a>
+        </nav>
+      </div>
+      <div class="wrap case-content">
+        <section class="case-section overview" id="contexto">
+          <div>
+            <p class="eyebrow">SLA · OLA · Melhoria contínua</p>
+            <h2>Contexto e problema</h2>
+            <p>No <a href="https://github.com/ffutagawa/Painel-incidentes-sla">Painel de Incidentes e SLA</a>, o cumprimento do SLA do ERP passou de 83,3% em agosto para 90,0% em outubro, e o módulo Fiscal concentrou 8 dos 12 atrasos. Os números existiam. O que faltava era um rito que levasse esses números a uma decisão.</p>
+            <p>Sem esse rito, o relatório de SLA vira uma planilha montada quando alguém pede. Cada área calcula de um jeito, as exclusões são informais e as metas definidas na implantação do ERP nunca mais são revisadas.</p>
+            <p class="goal"><strong>Objetivo.</strong> Garantir que o nível de serviço seja medido da mesma forma todo mês, discutido com o negócio e melhorado com ações rastreáveis.</p>
+          </div>
+          <aside class="scope">
+            <h3>Escopo do processo</h3>
+            <dl><dt>Dono proposto</dt><dd>Gerente de TI, com execução pelo gestor de nível de serviço.</dd><dt>Frequência</dt><dd>Mensal, com revisão antecipada se um serviço crítico entrar em risco.</dd><dt>Entrada</dt><dd>Medições da ferramenta ITSM, SLA vigente e plano de melhoria.</dd><dt>Saída</dt><dd>Relatório de serviço, plano de ações atualizado e, quando preciso, nova versão do SLA.</dd><dt>Referências</dt><dd>ITIL 4, Gestão de nível de serviço · COBIT 2019, APO09.</dd></dl>
+          </aside>
+        </section>
+        <section class="case-section" id="processo">
+          <div class="section-title case-heading"><h2>Desenho do processo</h2><p>Compare o cenário de partida com o fluxo proposto.</p></div>
+          <div class="process-box" data-process>
+            <div class="view-switch" aria-label="Visão do processo">
+              <button type="button" data-view="asis" aria-controls="asis" aria-pressed="false">AS-IS <small>Cenário de partida</small></button>
+              <button type="button" data-view="tobe" aria-controls="tobe" aria-pressed="true">TO-BE <small>Fluxo proposto</small></button>
+            </div>
+            <div class="process-panel" id="asis">
+              <h3>AS-IS hipotético</h3>
+              <p>Cenário didático descrito em texto, sem levantamento de campo.</p>
+              <ul class="control-grid"><li><strong>Números que não batem</strong><p>O SLA é extraído em planilha manual. O painel, a planilha e a ferramenta mostram percentuais diferentes para o mesmo mês.</p></li><li><strong>Desvio sem consequência</strong><p>O mês fora da meta é comentado na reunião, mas ninguém registra causa, ação ou prazo. O mesmo desvio volta no mês seguinte.</p></li><li><strong>Acordo congelado</strong><p>As metas foram definidas na implantação do ERP. Não há versão vigente conhecida nem aceite formal do negócio.</p></li></ul>
+            </div>
+            <div class="process-panel" id="tobe">
+              <h3 class="sr-only">TO-BE · Fluxo proposto</h3>
+              <div class="viewer" data-viewer>
+    <div class="viewer-toolbar">
+      <div class="viewer-label"><strong>Diagrama do processo</strong><span>BPMN 2.0 · TO-BE</span></div>
+      <div class="viewer-actions" aria-label="Controles do diagrama">
+        <button type="button" data-action="out" aria-label="Reduzir zoom"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+        <output aria-live="polite" data-scale></output>
+        <button type="button" data-action="in" aria-label="Aumentar zoom"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+        <button type="button" data-action="fit" class="text-action">Ajustar</button>
+        <button type="button" data-action="full" aria-label="Ampliar visualização"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
+      </div>
+    </div>
+    <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagrama rolável de Nível de serviço">
+      <img src="../assets/diagramas/04-gestao-nivel-servico.svg" alt="Diagrama TO-BE de Gestão de nível de serviço, com as raias de Responsável de negócio, Gestor de nível de serviço, Sustentação ERP e Ferramenta ITSM. As decisões e exceções estão descritas nos cenários abaixo." draggable="false">
+    </div>
+    <div class="viewer-foot"><span>Use o zoom e role ou arraste para explorar.</span><a href="../assets/diagramas/04-gestao-nivel-servico.svg" target="_blank" rel="noopener">Abrir SVG</a></div>
+  </div>
+  <dialog class="diagram-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-bar"><h2 id="dialog-title">Gestão de nível de serviço</h2><button type="button" data-action="close" aria-label="Fechar visualização"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div data-dialog-content></div>
+  </dialog>
+              <h3 class="controls-title">Controles e evidências</h3>
+              <ul class="control-grid"><li><strong>Medir com uma regra só</strong><p>A ferramenta calcula os indicadores pelo dicionário acordado, e as exclusões seguem regras escritas no SLA (S1, S2).</p><span><b>Evidência.</b> Dicionário de indicadores e registro de exclusões justificadas.</span></li><li><strong>Todo desvio vira ação</strong><p>A sustentação aponta a causa. Desvio recorrente ou em serviço crítico abre problema ou projeto DMAIC (S3, S4).</p><span><b>Evidência.</b> Plano de melhoria com dono, prazo e vínculo ao problema.</span></li><li><strong>Acordo vivo e aprovado</strong><p>Mudanças de meta geram nova versão do SLA, com aceite do negócio e atualização da ferramenta (S5).</p><span><b>Evidência.</b> Histórico de versões do SLA com data e aprovador.</span></li></ul>
+            </div>
+          </div>
+        </section>
+        <section class="case-section" id="acordo">
+          <div class="section-title case-heading"><h2>Acordo e papéis</h2><p>O que se promete ao negócio, o que sustenta essa promessa e quem responde por cada etapa.</p></div>
+          <ul class="control-grid agreements"><li><strong>SLA</strong><p>TI ↔ negócio. Prazo de restauração por prioridade e meta mensal de cumprimento.</p><span><b>Exemplo.</b> P1 restaurado em até 2 horas em ≥ 95% dos casos.</span></li><li><strong>OLA</strong><p>Entre equipes internas. Garante que as etapas cabem no prazo do SLA.</p><span><b>Exemplo.</b> Service desk triagem P1 em 15 min. Sustentação assume em 30 min.</span></li><li><strong>Contrato de apoio</strong><p>Com o fornecedor do ERP. Cobre os casos que dependem do N3 externo.</p><span><b>Exemplo.</b> Resposta do fornecedor a P1 em até 1 hora, 24×7.</span></li></ul>
+          <div class="table-frame">
+            <table><caption>Metas do SLA de exemplo (ERP)</caption><thead><tr><th scope="col">Prioridade</th><th scope="col">Prazo de restauração</th><th scope="col">Meta mensal de cumprimento</th></tr></thead>
+              <tbody><tr><th scope="row">P1 · Crítica</th><td>120 minutos corridos</td><td>≥ 95%</td></tr><tr><th scope="row">P2 · Alta</th><td>240 minutos corridos</td><td>≥ 90%</td></tr><tr><th scope="row">P3 · Média</th><td>480 minutos corridos</td><td>≥ 90%</td></tr><tr><th scope="row">P4 · Baixa</th><td>960 minutos corridos</td><td>≥ 85%</td></tr></tbody>
+            </table>
+          </div>
+          <p class="source-note">Os prazos repetem as metas fictícias do Painel de Incidentes e SLA. As metas de cumprimento são uma proposta para a primeira versão do acordo.</p>
+          <div class="table-frame raci">
+            <table><caption>Matriz RACI do processo</caption><thead><tr><th scope="col">Atividade</th><th scope="col">Gerente de TI</th><th scope="col">Gestor de nível de serviço</th><th scope="col">Sustentação ERP</th><th scope="col">Responsável de negócio</th></tr></thead>
+              <tbody><tr><th scope="row">Medir e validar indicadores</th><td>I</td><td>A/R</td><td>C</td><td>–</td></tr><tr><th scope="row">Analisar causa do desvio</th><td>I</td><td>A</td><td>R</td><td>–</td></tr><tr><th scope="row">Abrir problema ou projeto DMAIC</th><td>A</td><td>R</td><td>C</td><td>I</td></tr><tr><th scope="row">Publicar relatório e conduzir a reunião</th><td>I</td><td>A/R</td><td>C</td><td>I</td></tr><tr><th scope="row">Negociar nova versão do SLA</th><td>A</td><td>R</td><td>C</td><td>C</td></tr><tr><th scope="row">Aprovar nova versão do SLA</th><td>C</td><td>I</td><td>I</td><td>A/R</td></tr></tbody>
+            </table>
+          </div>
+          <p class="source-note"><strong>R</strong> executa · <strong>A</strong> responde pelo resultado (um por atividade) · <strong>C</strong> é consultado · <strong>I</strong> é informado.</p>
+        </section>
+        <section class="case-section" id="indicadores">
+          <div class="section-title case-heading"><h2>Resultados esperados</h2><p>Hipóteses para testar em um piloto, com linha de base e metas acordadas com o negócio.</p></div>
+          <ul class="outcomes"><li>Um único número de SLA em todos os relatórios.</li><li>Todo desvio com causa, dono e prazo.</li><li>Metas revisadas com base em dados, não em percepção.</li></ul>
+          <div class="table-frame">
+            <table><caption>Indicadores propostos</caption><thead><tr><th scope="col">Indicador</th><th scope="col">Como calcular</th><th scope="col">Apuração</th></tr></thead>
+              <tbody><tr><th scope="row">Cumprimento do SLA</th><td>Incidentes restaurados no prazo ÷ incidentes restaurados com SLA aplicável × 100.</td><td>Mensal, por prioridade e por módulo.</td></tr><tr><th scope="row">Desvios com ação registrada</th><td>Desvios do mês com causa, ação, dono e prazo ÷ desvios do mês × 100.</td><td>Mensal. Meta proposta: 100%.</td></tr><tr><th scope="row">Ações concluídas no prazo</th><td>Ações do plano concluídas até a data prevista ÷ ações com prazo vencido no período × 100.</td><td>Mensal, acumulado de 3 meses.</td></tr><tr><th scope="row">Pontualidade do relatório</th><td>Relatórios publicados até o 5º dia útil ÷ meses do período × 100.</td><td>Trimestral.</td></tr></tbody>
+            </table>
+          </div>
+          <p class="source-note"><strong>Fontes sugeridas.</strong> Ferramenta ITSM, registro de melhorias, registros de problema e histórico de versões do SLA.</p>
+        </section>
+        <section class="case-section" id="cenarios">
+          <div class="section-title case-heading"><h2>Cenários de validação</h2><p>Abra um cenário para acompanhar o caminho esperado no processo.</p></div>
+          <div class="scenarios"><details><summary>Todas as metas atingidas<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>A ferramenta gera as medições, o gestor valida as exclusões e publica o relatório. O negócio revisa os resultados na reunião e, sem mudança no acordo, o ciclo se encerra.</p></details><details><summary>Desvio pontual em uma prioridade<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>A sustentação analisa a causa. Como o desvio não é recorrente, o gestor registra a ação no plano de melhoria e a leva ao relatório do mês.</p></details><details><summary>Desvio recorrente no módulo Fiscal<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>Com o Fiscal fora da meta por dois meses seguidos, a sustentação abre um projeto de melhoria. Foi esse gatilho que originou o <a href="https://github.com/ffutagawa/DMAIC-sla-fiscal">projeto DMAIC de SLA fiscal</a>. A ação fica no plano e é acompanhada nos ciclos seguintes.</p></details><details><summary>Negócio pede uma meta mais exigente<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>O gestor avalia o histórico e a capacidade da equipe, negocia a nova meta e revisa os OLAs. O negócio aprova a nova versão e a ferramenta passa a medir por ela a partir do mês seguinte.</p></details><details><summary>Exclusão contestada pelo negócio<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>A regra escrita no SLA decide o caso. Se a situação não estiver prevista, ela entra na pauta como mudança do acordo e segue o caminho de negociação e aprovação.</p></details></div>
+          <p class="source-note">Estudo demonstrativo elaborado com apoio de IA. Modelo BPMN 2.0 para revisão no Bizagi Modeler. Importação no aplicativo e medição em operação ainda pendentes.</p>
+        </section>
+        <nav class="case-next" aria-label="Navegação entre projetos"><a href="../#projetos">Todos os projetos</a><a href="../gestao-de-incidentes/"><small>Próximo estudo</small><strong>Gestão de incidentes de ERP</strong></a></nav>
+      </div>
+    </main>
+  <footer>
+    <div class="wrap footer-row">
+      <div><strong>Fabrício Futagawa</strong><span>Governança de TI · Processos · ITSM</span></div>
+      <a href="../#projetos">Estudos de caso</a>
+    </div>
+  </footer>
+</body>
+</html>
