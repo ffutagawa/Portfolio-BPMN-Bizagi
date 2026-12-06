@@ -7,8 +7,18 @@ Estudos demonstrativos de gestão de serviços de TI, inspirados na minha experi
 | Gestão de incidentes de ERP | Triagem por impacto e urgência, escalonamento e validação da restauração com o negócio. | [Diagrama](assets/diagramas/01-gestao-incidentes.svg) · [BPMN](assets/modelos/01-gestao-incidentes.bpmn) |
 | Gestão de mudanças de TI (GMUD) | Avaliação de risco, autorização, testes e plano de reversão. | [Diagrama](assets/diagramas/02-gestao-mudancas.svg) · [BPMN](assets/modelos/02-gestao-mudancas.bpmn) |
 | Análise de problemas recorrentes | Investigação de causa raiz, reavaliação de pendências e verificação de eficácia. | [Diagrama](assets/diagramas/03-gestao-problemas.svg) · [BPMN](assets/modelos/03-gestao-problemas.bpmn) |
+| Gestão de nível de serviço | Ciclo mensal de revisão do SLA com o negócio, gatilho para problema ou DMAIC, matriz RACI e versionamento do acordo (ITIL 4 e COBIT APO09). | [Diagrama](assets/diagramas/04-gestao-nivel-servico.svg) · [BPMN](assets/modelos/04-gestao-nivel-servico.bpmn) |
 
 Os cenários AS-IS são hipotéticos. Os diagramas TO-BE representam propostas, e os indicadores foram definidos para uma futura avaliação em piloto. Os arquivos BPMN 2.0 estão disponíveis para revisão no Bizagi Modeler.
+
+O estudo de nível de serviço fecha o ciclo com os outros projetos: ele usa as metas do [Painel de Incidentes e SLA](https://github.com/ffutagawa/Painel-incidentes-sla) e mostra o gatilho que leva um desvio recorrente a um projeto como o [DMAIC de SLA fiscal](https://github.com/ffutagawa/DMAIC-sla-fiscal). O modelo e o diagrama são gerados por `scripts/gerar_nivel_servico.py`.
+
+## Como abrir no Bizagi
+
+1. No Bizagi Modeler, crie um modelo em branco.
+2. Na aba **Exportar/Importar**, clique em **Importar → BPMN** e escolha um arquivo de `assets/modelos/`.
+3. Clique em uma tarefa e abra as propriedades para ver a descrição da atividade e a referência à ITIL 4 ou ao COBIT 2019.
+4. Salve no formato nativo (`.bpm`) se quiser continuar editando no Bizagi.
 
 ## Visualização interativa
 
