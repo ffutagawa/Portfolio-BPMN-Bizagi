@@ -1,4 +1,4 @@
-# Portfólio de Bizagi e BPMN | Fabrício Futagawa
+# Portfólio de Governança de TI e Processos | Fabrício Futagawa
 
 Estudos demonstrativos de gestão de serviços de TI, inspirados na minha experiência com sustentação de ERP. O portfólio mostra como estruturar responsabilidades, registrar decisões e definir indicadores em processos de TI.
 
