@@ -37,6 +37,7 @@ svg { display: block; }
 .violet { --accent: #5940a0; --tint: #f1edfd; --edge: #dcd2f7; --monitor: #c3aafd; }
 .blue { --accent: #235d99; --tint: #eaf4fe; --edge: #c2dcf6; --monitor: #8dcafa; }
 .amber { --accent: #8a5300; --tint: #fdf4e4; --edge: #f0d9ad; --monitor: #f6c56b; }
+.rose { --accent: #a03450; --tint: #fdeff3; --edge: #f3cdd8; --monitor: #f7a8bd; }
 
 .top { color: white; background: var(--navy); border-bottom: 1px solid #26334a; }
 .top-row, .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 74px; }
@@ -78,6 +79,7 @@ svg { display: block; }
 .node-1 { left: 67.5%; top: 13%; }
 .node-2 { left: 67.5%; top: 68%; }
 .node-3 { left: 8%; top: 9%; }
+.node-4 { left: 8%; top: 71%; }
 
 .projects { padding-block: 58px 0; scroll-margin-top: 18px; }
 .section-title { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 26px; }
@@ -204,6 +206,13 @@ tbody td:last-child { width: 28%; }
 .case-next a { color: var(--accent); font-weight: 700; text-underline-offset: 3px; }
 .case-next a:last-child { text-align: right; }
 .case-next small { display: block; color: var(--muted); font-size: .8rem; }
+
+/* Quinto estudo: cartão em largura total, para não ficar sozinho na última linha */
+@media (min-width: 761px) {
+  .project-card.wide { grid-column: 1 / -1; display: grid; grid-template-columns: .42fr 1fr; }
+  .project-card.wide .card-visual { border-bottom: 0; border-right: 1px solid var(--edge); }
+  .project-card.wide .card-body { justify-content: center; max-width: 640px; }
+}
 
 @media (max-width: 995px) {
   .wrap { width: calc(100% - 56px); }

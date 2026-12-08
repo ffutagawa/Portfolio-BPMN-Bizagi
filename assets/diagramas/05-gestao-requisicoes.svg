@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2348 644" width="2348" height="644" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#52606d"/></marker></defs>
+<rect width="2348" height="644" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="600" fill="#1f2933">TO-BE · Gestão de requisições: exigência legal (CBS/IBS) da triagem à implantação (ITIL 4)</text>
+<rect x="20" y="40" width="2308" height="112" fill="#f5f7fa" stroke="#cbd2d9"/>
+<rect x="20" y="40" width="30" height="112" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,96.0) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">Área Fiscal</text>
+<rect x="20" y="152" width="2308" height="112" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="20" y="152" width="30" height="112" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,208.0) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">Service Desk</text>
+<rect x="20" y="264" width="2308" height="112" fill="#f5f7fa" stroke="#cbd2d9"/>
+<rect x="20" y="264" width="30" height="112" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,320.0) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">Desenvolvimento</text>
+<rect x="20" y="376" width="2308" height="112" fill="#ffffff" stroke="#cbd2d9"/>
+<rect x="20" y="376" width="30" height="112" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,432.0) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">Homologação</text>
+<rect x="20" y="488" width="2308" height="112" fill="#f5f7fa" stroke="#cbd2d9"/>
+<rect x="20" y="488" width="30" height="112" fill="#e4e7eb" stroke="#cbd2d9"/>
+<text transform="translate(40,544.0) rotate(-90)" text-anchor="middle" font-size="11" font-weight="600" fill="#323f4b">CAB / Mudanças</text>
+<path d="M166,96 L216,96" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M328,96 L334,96 L334,208 L340,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M452,208 L498,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M542,208 L588,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="552" y="202" font-size="10" font-weight="600" fill="#1f2933">Sim</text>
+<path d="M700,208 L750,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M520,230 L520,544 L588,544" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="526" y="244" font-size="10" font-weight="600" fill="#1f2933">Não</text>
+<path d="M700,544 L706,544 L706,320 L712,320" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M824,320 L836,320" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M948,320 L954,320 L954,432 L960,432" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M1072,432 L1118,432" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M1140,410 L1140,272 L892,272 L892,286" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="1146" y="404" font-size="10" font-weight="600" fill="#1f2933">Não</text>
+<path d="M1162,432 L1185,432 L1185,96 L1208,96" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="1172" y="426" font-size="10" font-weight="600" fill="#1f2933">Sim</text>
+<path d="M1320,96 L1326,96 L1326,208 L1332,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M1444,208 L1450,208 L1450,544 L1456,544" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M1568,544 L1614,544" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M1636,522 L1636,160 L1388,160 L1388,174" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="1642" y="516" font-size="10" font-weight="600" fill="#1f2933">Não</text>
+<path d="M1658,544 L1681,544 L1681,320 L1704,320" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="1668" y="538" font-size="10" font-weight="600" fill="#1f2933">Sim</text>
+<path d="M1816,320 L1822,320 L1822,208 L1828,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M1940,208 L1986,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M2030,208 L2076,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="2040" y="202" font-size="10" font-weight="600" fill="#1f2933">Sim</text>
+<path d="M2008,230 L2008,320 L2076,320" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<text x="2014" y="244" font-size="10" font-weight="600" fill="#1f2933">Não</text>
+<path d="M2188,320 L2238,320" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<path d="M2188,208 L2238,208" fill="none" stroke="#52606d" stroke-width="1.5" marker-end="url(#seta)"/>
+<circle cx="148" cy="96" r="16" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="148" y="129.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="400"><tspan x="148" dy="0">Nova exigência legal</tspan><tspan x="148" dy="12">ou pedido do Fiscal</tspan></text>
+<rect x="216" y="62" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="272" y="93.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="272" dy="0">Analisar a norma e</tspan><tspan x="272" dy="13">abrir a requisição</tspan></text>
+<rect x="340" y="174" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="396" y="199.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="396" dy="0">Registrar e</tspan><tspan x="396" dy="13">classificar a</tspan><tspan x="396" dy="13">requisição</tspan></text>
+<polygon points="520,186 542,208 520,230 498,208" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<path d="M512,200 L528,216 M528,200 L512,216" stroke="#3e4c59" stroke-width="2.5"/>
+<text x="520" y="169.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="600"><tspan x="520" dy="0">Requisição padrão e</tspan><tspan x="520" dy="12">pré-aprovada?</tspan></text>
+<rect x="588" y="174" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="644" y="199.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="644" dy="0">Atender pelo</tspan><tspan x="644" dy="13">catálogo de</tspan><tspan x="644" dy="13">requisições</tspan></text>
+<circle cx="768" cy="208" r="16" fill="#ffffff" stroke="#3e4c59" stroke-width="4"/>
+<text x="768" y="241.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="400"><tspan x="768" dy="0">Requisição atendida</tspan><tspan x="768" dy="12">e fechada</tspan></text>
+<rect x="588" y="510" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="644" y="535.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="644" dy="0">Abrir RFC e</tspan><tspan x="644" dy="13">analisar impacto e</tspan><tspan x="644" dy="13">riscos</tspan></text>
+<rect x="712" y="286" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="768" y="317.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="768" dy="0">Planejar ondas,</tspan><tspan x="768" dy="13">testes e rollback</tspan></text>
+<rect x="836" y="286" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="892" y="317.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="892" dy="0">Desenvolver e</tspan><tspan x="892" dy="13">pré-validar</tspan></text>
+<rect x="960" y="398" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="1016" y="423.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="1016" dy="0">Executar testes e</tspan><tspan x="1016" dy="13">registrar</tspan><tspan x="1016" dy="13">evidências</tspan></text>
+<polygon points="1140,410 1162,432 1140,454 1118,432" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<path d="M1132,424 L1148,440 M1148,424 L1132,440" stroke="#3e4c59" stroke-width="2.5"/>
+<text x="1140" y="471.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="600"><tspan x="1140" dy="0">Testes aprovados?</tspan></text>
+<rect x="1208" y="62" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="1264" y="93.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="1264" dy="0">Validar o resultado</tspan><tspan x="1264" dy="13">com o Fiscal</tspan></text>
+<rect x="1332" y="174" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="1388" y="205.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="1388" dy="0">Registrar GMUD com</tspan><tspan x="1388" dy="13">plano de rollback</tspan></text>
+<rect x="1456" y="510" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="1512" y="541.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="1512" dy="0">Avaliar a GMUD no</tspan><tspan x="1512" dy="13">CAB</tspan></text>
+<polygon points="1636,522 1658,544 1636,566 1614,544" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<path d="M1628,536 L1644,552 M1644,536 L1628,552" stroke="#3e4c59" stroke-width="2.5"/>
+<text x="1636" y="583.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="600"><tspan x="1636" dy="0">GMUD aprovada?</tspan></text>
+<rect x="1704" y="286" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="1760" y="324.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="1760" dy="0">Implantar por onda</tspan></text>
+<rect x="1828" y="174" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="1884" y="199.0" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="1884" dy="0">Validar as</tspan><tspan x="1884" dy="13">primeiras notas em</tspan><tspan x="1884" dy="13">produção</tspan></text>
+<polygon points="2008,186 2030,208 2008,230 1986,208" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<path d="M2000,200 L2016,216 M2016,200 L2000,216" stroke="#3e4c59" stroke-width="2.5"/>
+<text x="2008" y="175.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="600"><tspan x="2008" dy="0">Notas autorizadas?</tspan></text>
+<rect x="2076" y="286" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="2132" y="317.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="2132" dy="0">Acionar rollback e</tspan><tspan x="2132" dy="13">abrir problema</tspan></text>
+<rect x="2076" y="174" width="112" height="68" rx="8" fill="#ffffff" stroke="#3e4c59" stroke-width="1.5"/>
+<text x="2132" y="192.5" text-anchor="middle" font-size="11" fill="#1f2933" font-weight="400"><tspan x="2132" dy="0">Consolidar</tspan><tspan x="2132" dy="13">evidências,</tspan><tspan x="2132" dy="13">registrar lições e</tspan><tspan x="2132" dy="13">encerrar</tspan></text>
+<circle cx="2256" cy="208" r="16" fill="#ffffff" stroke="#3e4c59" stroke-width="4"/>
+<text x="2256" y="247.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="400"><tspan x="2256" dy="0">Requisição encerrada</tspan></text>
+<circle cx="2256" cy="320" r="16" fill="#ffffff" stroke="#3e4c59" stroke-width="4"/>
+<text x="2256" y="353.6" text-anchor="middle" font-size="10" fill="#1f2933" font-weight="400"><tspan x="2256" dy="0">Onda revertida;</tspan><tspan x="2256" dy="12">replanejar</tspan></text>
+</svg>

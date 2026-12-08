@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo, triagem e atendimento de requisições de ERP, com a decisão entre requisição padrão e mudança aplicada a uma exigência legal (CBS/IBS).">
+  <meta name="theme-color" content="#0c1629">
+  <title>Gestão de requisições de ERP | Fabrício Futagawa</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="case">
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="../" aria-label="Fabrício Futagawa, início"><span class="mark">FF</span><span>Fabrício Futagawa<small>Portfólio BPMN</small></span></a>
+      <nav aria-label="Navegação principal">
+        <a href="../#projetos" aria-current="true">Projetos</a>
+        <a href="../#sobre">Sobre mim</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="rose">
+      <section class="case-hero">
+        <div class="wrap">
+          <nav class="breadcrumbs" aria-label="Localização"><a href="../#projetos">Projetos</a><span aria-hidden="true">/</span><span aria-current="page">Requisições</span></nav>
+          <div class="case-title-grid">
+            <div>
+              <p class="eyebrow"><span class="rule"></span> Atendimento de serviços</p>
+              <h1>Gestão de requisições de ERP</h1>
+              <p>Catálogo, triagem e atendimento de requisições, com a decisão entre requisição padrão e mudança aplicada a uma exigência legal (CBS/IBS).</p>
+            </div>
+            <a class="button button-primary" href="../assets/modelos/05-gestao-requisicoes.bpmn" download><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> Baixar modelo BPMN</a>
+          </div>
+        </div>
+      </section>
+      <div class="case-menu">
+        <nav class="wrap" aria-label="Seções do estudo">
+          <a href="#contexto">Contexto</a><a href="#processo">AS-IS e TO-BE</a><a href="#indicadores">Indicadores</a><a href="#cenarios">Cenários</a>
+        </nav>
+      </div>
+      <div class="wrap case-content">
+        <section class="case-section overview" id="contexto">
+          <div>
+            <p class="eyebrow">Requisição · Catálogo · Classificação</p>
+            <h2>Contexto e problema</h2>
+            <p>Requisições de serviço são pedidos padronizados e de baixo risco, como liberar um acesso ou gerar um relatório de conferência. Quando um pedido não é padrão, como adequar o ERP a uma nova exigência legal, tratá-lo como requisição comum esconde o risco e dispensa a análise de impacto.</p>
+            <p>Este estudo cobre o atendimento pelo catálogo e a triagem que decide se a demanda é requisição padrão ou mudança normal (RFC). O caso é a Reforma Tributária do consumo (CBS e IBS), que chega ao Service Desk como requisição e precisa virar mudança.</p>
+            <p class="goal"><strong>Objetivo.</strong> Atender o que é padrão com rapidez e rastreabilidade, e encaminhar o que não é padrão ao processo de mudanças, mantendo a requisição como ponto de acompanhamento.</p>
+          </div>
+          <aside class="scope">
+            <h3>Escopo do processo</h3>
+            <dl><dt>Dono proposto</dt><dd>Gerente de Sustentação (Service Desk)</dd><dt>Entrada</dt><dd>Pedido do solicitante com a norma de origem, quando legal, os documentos e clientes afetados e o prazo.</dd><dt>Saída</dt><dd>Requisição atendida e fechada, ou RFC aberta com a requisição acompanhando o status até a implantação.</dd></dl>
+          </aside>
+        </section>
+        <section class="case-section" id="processo">
+          <div class="section-title case-heading"><h2>Desenho do processo</h2><p>Compare o cenário de partida com o fluxo proposto.</p></div>
+          <div class="process-box" data-process>
+            <div class="view-switch" aria-label="Visão do processo">
+              <button type="button" data-view="asis" aria-controls="asis" aria-pressed="false">AS-IS <small>Cenário de partida</small></button>
+              <button type="button" data-view="tobe" aria-controls="tobe" aria-pressed="true">TO-BE <small>Fluxo proposto</small></button>
+            </div>
+            <div class="process-panel" id="asis">
+              <h3>AS-IS hipotético</h3>
+              <p>Cenário didático descrito em texto, sem levantamento de campo.</p>
+              <ul class="control-grid"><li><strong>Tudo vira chamado genérico</strong><p>A demanda entra como incidente ou melhoria, sem catálogo e sem distinguir pedido padrão de mudança.</p></li><li><strong>Prazo legal sem dono</strong><p>A data da norma não é registrada e o atraso só aparece quando o cliente emite um documento com erro.</p></li><li><strong>Encerramento sem evidência</strong><p>O chamado fecha sem ligar norma, teste e aprovação, o que dificulta a explicação em uma auditoria.</p></li></ul>
+            </div>
+            <div class="process-panel" id="tobe">
+              <h3 class="sr-only">TO-BE · Fluxo proposto</h3>
+              <div class="viewer" data-viewer>
+    <div class="viewer-toolbar">
+      <div class="viewer-label"><strong>Diagrama do processo</strong><span>BPMN 2.0 · TO-BE</span></div>
+      <div class="viewer-actions" aria-label="Controles do diagrama">
+        <button type="button" data-action="out" aria-label="Reduzir zoom"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+        <output aria-live="polite" data-scale></output>
+        <button type="button" data-action="in" aria-label="Aumentar zoom"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+        <button type="button" data-action="fit" class="text-action">Ajustar</button>
+        <button type="button" data-action="full" aria-label="Ampliar visualização"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
+      </div>
+    </div>
+    <div class="diagram-scroll" tabindex="0" role="region" aria-label="Diagrama rolável de Requisições">
+      <img src="../assets/diagramas/05-gestao-requisicoes.svg" alt="Diagrama TO-BE de Gestão de requisições de ERP, com as raias de Área Fiscal, Service Desk, Desenvolvimento, Homologação e CAB / Mudanças. As decisões e exceções estão descritas nos cenários abaixo." draggable="false">
+    </div>
+    <div class="viewer-foot"><span>Use o zoom e role ou arraste para explorar.</span><a href="../assets/diagramas/05-gestao-requisicoes.svg" target="_blank" rel="noopener">Abrir SVG</a></div>
+  </div>
+  <dialog class="diagram-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-bar"><h2 id="dialog-title">Gestão de requisições de ERP</h2><button type="button" data-action="close" aria-label="Fechar visualização"><svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div data-dialog-content></div>
+  </dialog>
+              <h3 class="controls-title">Controles e evidências</h3>
+              <ul class="control-grid"><li><strong>Classificar a requisição</strong><p>Aplicar os critérios de requisição padrão: procedimento documentado, baixo risco, pré-aprovação e nenhuma alteração fora de faixa.</p><span><b>Evidência.</b> Decisão registrada com os critérios aplicados.</span></li><li><strong>Atender pelo catálogo</strong><p>Itens padrão têm aprovador, roteiro e SLA definidos, como carga de classificação tributária ou ambiente de homologação.</p><span><b>Evidência.</b> Aprovação, quando houver, e tempo de atendimento.</span></li><li><strong>Tratar como mudança o que não é padrão</strong><p>A exigência legal abre uma RFC, passa por testes, GMUD por onda e plano de reversão, e a requisição acompanha o status.</p><span><b>Evidência.</b> Matriz norma, requisito, teste, evidência e GMUD.</span></li></ul>
+            </div>
+        </section>
+        <section class="case-section" id="indicadores">
+          <div class="section-title case-heading"><h2>Resultados esperados</h2><p>Hipóteses para testar em um piloto, com linha de base e metas acordadas com o negócio.</p></div>
+          <ul class="outcomes"><li>Pedidos padrão atendidos em prazo previsível.</li><li>Demandas de risco alto tratadas como mudança desde a triagem.</li><li>Prazo legal registrado e acompanhado até a implantação.</li></ul>
+          <div class="table-frame">
+            <table><caption>Indicadores propostos</caption><thead><tr><th scope="col">Indicador</th><th scope="col">Como calcular</th><th scope="col">Apuração</th></tr></thead>
+              <tbody><tr><th scope="row">Atendimento no SLA</th><td>Requisições do catálogo atendidas dentro do SLA ÷ requisições do catálogo atendidas × 100.</td><td>Mensal, por item do catálogo.</td></tr><tr><th scope="row">Qualidade da triagem</th><td>Requisições reclassificadas como mudança depois de iniciado o atendimento ÷ requisições triadas × 100.</td><td>Mensal; uma taxa alta indica critério de triagem pouco claro.</td></tr><tr><th scope="row">Reabertura</th><td>Requisições reabertas em até 7 dias ÷ requisições fechadas × 100.</td><td>Mensal, por item do catálogo.</td></tr><tr><th scope="row">Folga até o prazo legal</th><td>Dias entre a implantação da onda e o prazo legal do documento (negativo se após o prazo).</td><td>Por onda, com revisão a cada novo ato.</td></tr></tbody>
+            </table>
+          </div>
+          <p class="source-note"><strong>Fontes sugeridas.</strong> Registros de requisições e RFCs, aprovações do catálogo, histórico de GMUD e evidências de testes.</p>
+        </section>
+        <section class="case-section" id="cenarios">
+          <div class="section-title case-heading"><h2>Cenários de validação</h2><p>Abra um cenário para acompanhar o caminho esperado no processo.</p></div>
+          <div class="scenarios"><details><summary>Requisição padrão atendida<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>O Service Desk confirma os critérios, aciona o aprovador do item e atende pelo roteiro. O solicitante confirma e a requisição é fechada.</p></details><details><summary>Exigência legal vira mudança<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>A requisição não atende aos critérios de padrão. O Service Desk abre a RFC, o CAB recebe a análise de impacto e a requisição passa a refletir o status da mudança.</p></details><details><summary>Teste reprovado volta ao desenvolvimento<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>Se um teste falha, a equipe corrige e executa de novo. A GMUD só é registrada com os testes aprovados e as evidências anexadas.</p></details><details><summary>Rollback na onda<svg class="" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>Se as primeiras notas da onda não são autorizadas, a equipe aciona o plano de reversão, abre um problema para a causa-raiz e replaneja a onda com nova GMUD.</p></details></div>
+          <p class="source-note">Estudo demonstrativo elaborado com apoio de IA. Modelo BPMN 2.0 para revisão no Bizagi Modeler. Importação no aplicativo e medição em operação ainda pendentes.</p>
+          <p class="source-note"><strong>Caso CBS/IBS.</strong> Normas e prazos são reais, consultados em 07/12/2026 (Ato Conjunto RFB/CGIBS nº 4/2026) e podem mudar. Clientes, status e números são fictícios. Documentos, matriz de rastreabilidade, consultas SQL e painel estão no <a href="https://github.com/ffutagawa/Requisicao-legal-cbs-ibs" target="_blank" rel="noopener">repositório do projeto</a>. Não é consultoria tributária.</p>
+        </section>
+        <nav class="case-next" aria-label="Navegação entre projetos"><a href="../#projetos">Todos os projetos</a><a href="../gestao-de-incidentes/"><small>Próximo estudo</small><strong>Gestão de incidentes de ERP</strong></a></nav>
+      </div>
+    </main>
+  <footer>
+    <div class="wrap footer-row">
+      <div><strong>Fabrício Futagawa</strong><span>Governança de TI · Processos · ITSM</span></div>
+      <a href="../#projetos">Estudos de caso</a>
+    </div>
+  </footer>
+</body>
+</html>
