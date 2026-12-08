@@ -8,6 +8,7 @@ Estudos demonstrativos de gestão de serviços de TI, inspirados na minha experi
 | Gestão de mudanças de TI (GMUD) | Avaliação de risco, autorização, testes e plano de reversão. | [Diagrama](assets/diagramas/02-gestao-mudancas.svg) · [BPMN](assets/modelos/02-gestao-mudancas.bpmn) |
 | Análise de problemas recorrentes | Investigação de causa raiz, reavaliação de pendências e verificação de eficácia. | [Diagrama](assets/diagramas/03-gestao-problemas.svg) · [BPMN](assets/modelos/03-gestao-problemas.bpmn) |
 | Gestão de nível de serviço | Ciclo mensal de revisão do SLA com o negócio, gatilho para problema ou DMAIC, matriz RACI e versionamento do acordo (ITIL 4 e COBIT APO09). | [Diagrama](assets/diagramas/04-gestao-nivel-servico.svg) · [BPMN](assets/modelos/04-gestao-nivel-servico.bpmn) |
+| Gestão de requisições de ERP | Catálogo com aprovação e SLA, triagem entre requisição padrão e mudança (RFC) e um caso de exigência legal (CBS/IBS) com rastreabilidade norma → teste → GMUD. | [Diagrama](assets/diagramas/05-gestao-requisicoes.svg) · [BPMN](assets/modelos/05-gestao-requisicoes.bpmn) · [Projeto completo](https://github.com/ffutagawa/Requisicao-legal-cbs-ibs) |
 
 Os cenários AS-IS são hipotéticos. Os diagramas TO-BE representam propostas, e os indicadores foram definidos para uma futura avaliação em piloto. Os arquivos BPMN 2.0 estão disponíveis para revisão no Bizagi Modeler.
 
